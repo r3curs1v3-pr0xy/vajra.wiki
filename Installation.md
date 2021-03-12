@@ -8,7 +8,7 @@
 ### Steps to Install Vajra
 
 ```
-$ git clone https://github.com/r3curs1v3-pr0xy/vajra.git
+$ git clone --recursive https://github.com/r3curs1v3-pr0xy/vajra.git
 # sudo su (root access is required)
 # cd vajra/install
 # ./install.sh
