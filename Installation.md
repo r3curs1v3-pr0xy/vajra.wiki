@@ -76,7 +76,7 @@ Now the final step is to create a cron script to check any changes in javascript
 crontab -e
 ```
 create an entry like this:<br>
-**@daily cd /path/vajra/tools/jsmon/&& python3 jsmon.py** (replace path with home directory. i.e. /home/user/vajra/tools/jsmon/)
+**@daily cd /path/vajra/tools/jsmon/ && python3 jsmon.py** (replace path with home directory. i.e. /home/user/vajra/tools/jsmon/)
 
 ## Setup CertEagle to Monitor Subdomains
 
