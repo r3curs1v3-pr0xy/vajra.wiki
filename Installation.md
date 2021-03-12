@@ -25,7 +25,7 @@ Now we need to set password for CouchDB. It is mandatory to set password as **ha
 
 Don't worry! CouchDB is running on localhost which is 127.0.0.1 . Thus it is not accessable from outside.
 
-**After this, Vajra is ready run :)**
+**After this, Vajra is ready to run :)**
 
 ## Usage
 
