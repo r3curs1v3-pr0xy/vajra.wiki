@@ -10,6 +10,8 @@
 ```
 $ git clone --recursive https://github.com/r3curs1v3-pr0xy/vajra.git
 # sudo su (root access is required)
+# cd vajra/tools/ && chmod +x *
+# cd ../../
 # cd vajra/install
 # ./install.sh
 ```
