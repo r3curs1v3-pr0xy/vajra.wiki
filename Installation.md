@@ -121,7 +121,7 @@ $ screen -S vajra
 $ node index.js
 $ Press ctrl +A and D
 ```
-Vajra should be running on port 80. Now you can visit your external ip to get web interface. We run Vajra on another screen so that we can monitor logs anytime by going to that screen.
+Vajra should be running on port 80. Now you can visit your external ip to get web interface. We run Vajra on another screen so that we can monitor logs anytime by going to that screen. To login into panel, **visit url/login page**
 
 The default password is **root:toor**
 
