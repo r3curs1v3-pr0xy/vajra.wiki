@@ -13,6 +13,7 @@ $ git clone --recursive https://github.com/r3curs1v3-pr0xy/vajra.git
 # cd vajra/tools/ && chmod +x *
 # cd ../../
 # cd vajra/install
+# chmod +x ./install.sh
 # ./install.sh
 ```
 
