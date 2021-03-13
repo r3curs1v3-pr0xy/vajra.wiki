@@ -1,7 +1,7 @@
 ### Requirements:
  - Minimum of 1 GB of RAM
  - Recommended RAM is more than 2 GB
- - Debian based OS (currently tested in Ubuntu and Kali Linux)
+ - Debian based OS (currently tested in Ubuntu)
  - Minimum storage of 12 GB
  - A VPS is recommended
 
