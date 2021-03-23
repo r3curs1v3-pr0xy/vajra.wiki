@@ -5,7 +5,10 @@
  - Minimum storage of 12 GB
  - A VPS is recommended
 
+Now you can use Vajra through docker image. Follow these steps to install from Docker Image: https://github.com/r3curs1v3-pr0xy/vajra/blob/main/Docker.md
+
 **You can follow this video tutorial to install it:** https://www.youtube.com/watch?v=YKAKIaHYKP0
+
 ### Steps to Install Vajra
 
 ```
