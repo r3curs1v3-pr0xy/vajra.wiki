@@ -13,6 +13,7 @@
 
 1. git clone --recursive https://github.com/r3curs1v3-pr0xy/vajra.git
 2. Add API keys, tokens to GitDorker, CertEagel and Jsmon. (You can skip this for now)
+3. Edit **.env** file and change password and JWT Secret.
 3. Run ```docker-compose up``` (Vajra will start on port 80)
 
 **After this, Vajra is ready to run :)** You can visit your external IP if running on VPS to access Vajra.
