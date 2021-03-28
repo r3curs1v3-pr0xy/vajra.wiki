@@ -17,8 +17,9 @@ Now you can use Vajra through docker image. Follow these steps to install from D
 $ git clone --recursive https://github.com/r3curs1v3-pr0xy/vajra.git
 # sudo su (root access is required)
 # cd vajra/tools/ && chmod +x *
-# cd ../../
-# cd vajra/install
+# cd ../
+# nano .env  (Update username, password, and JWT Secret)
+# cd ./install
 # chmod +x ./install.sh
 # ./install.sh
 ```
